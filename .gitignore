@@ -1,0 +1,9 @@
+# Credenciais e secrets
+*.pem
+*.key
+.env
+ARO.md
+.env.*
+*secret*
+*credentials*
+config.json
